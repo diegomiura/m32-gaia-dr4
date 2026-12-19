@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "Please cite the software version or commit, the accompanying study, and the data sources used."
+type: software
+title: "A search for M32-like compact elliptical galaxies among SDSS point sources with Gaia DR4"
+authors:
+  - name: "M32 search contributors"
+license: MIT
+keywords:
+  - astronomy
+  - compact elliptical galaxies
+  - Gaia
+  - SDSS
+  - astrometry
