@@ -8,6 +8,15 @@ The search began with 1,246 SDSS point sources within a projected 150 kpc of 26 
 
 ![Optical selection and Gaia proper-motion statistics for the two candidates and comparison objects](docs/selection.png)
 
+## Candidate images
+
+Each SDSS DR18 cutout spans 38.4″ on a side. The candidate is the point source at the center.
+
+| Field 19 (near UGC 8266) | Field 3 |
+| :---: | :---: |
+| ![Field 19 candidate centered above the diffuse light of UGC 8266](data/extension/raw/image_1237665128548597774.jpg) | ![Field 3 candidate at the center, with a brighter object to the upper right](data/pilot/raw/image_1237665549969588976.jpg) |
+| SDSS `1237665128548597774` | SDSS `1237665549969588976` |
+
 ## Reproduce the results
 
 From the repository root, use Python 3.12. The reference run used CPython 3.12.14 on macOS. The package installation needs access to a Python package index or a local wheel cache. The analysis itself runs offline. All inputs are included in Git.
