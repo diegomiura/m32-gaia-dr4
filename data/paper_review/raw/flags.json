@@ -1,0 +1,13 @@
+{
+  "request": {
+    "url": "https://datalab.noirlab.edu/query/query",
+    "params": {
+      "sql": "SELECT ls_id,ra,dec,fitbits FROM ls_dr10.tractor WHERE q3c_radial_query(ra,dec,229.7554043,20.83047101,0.003) OR q3c_radial_query(ra,dec,197.848188,34.42536539,0.003)",
+      "ofmt": "csv",
+      "async": "False"
+    },
+    "post": false
+  },
+  "sha256": "92adfe94fa4f35ed40294239ea5190e528ecef5443b159fe07a46f70e241cfdc",
+  "utc": "2026-12-18T04:43:53.976234+00:00"
+}

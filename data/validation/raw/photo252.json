@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT q.idx,p.objID,p.ra,p.dec,p.type,p.clean,p.mjd,p.psfMag_g,p.psfMag_r,p.psfMag_i,p.extinction_g,p.extinction_r,p.extinction_i,p.psfMagErr_g,p.psfMagErr_r,p.psfMagErr_i,p.modelMag_g,p.modelMag_r,p.cModelMag_r,p.petroR50_r,f.psfWidth_r,s.specObjID,s.z AS specz,s.zWarning,s.class,s.snMedian,s.ra AS spec_ra,s.dec AS spec_dec,p.fieldID,f.muStart,f.muEnd,f.nuStart,f.nuEnd,r.node,r.incl\nFROM (VALUES (252,214.822500000E0,35.131500000E0),(253,183.963333333E0,13.217611111E0),(254,28.171250000E0,36.170666667E0),(255,29.088750000E0,5.629666667E0),(256,44.423750000E0,6.038638889E0),(257,44.435416667E0,6.033944444E0),(258,55.876100000E0,-7.585400000E0),(259,144.311400000E0,37.291800000E0),(260,146.212600000E0,12.512300000E0),(261,159.827300000E0,17.188100000E0)) AS q(idx,x,y) CROSS APPLY dbo.fGetNearbyObjEq(q.x,q.y,0.24) n\nJOIN PhotoObj p ON n.objID=p.objID JOIN Field f ON p.fieldID=f.fieldID JOIN Frame r ON p.fieldID=r.fieldID\nLEFT JOIN SpecObj s ON p.objID=s.bestObjID WHERE p.mode=1",
+      "format": "csv"
+    }
+  },
+  "sha256": "9647861caa45bd1595ddd64e5c10344c2c59deb61170e7568a4e6f9b531aafd4",
+  "utc": "2026-12-18T01:04:25.849079+00:00"
+}

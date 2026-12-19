@@ -1,0 +1,16 @@
+{
+  "request": {
+    "url": "https://www.legacysurvey.org/viewer/fits-cutout",
+    "params": {
+      "ra": 197.848188,
+      "dec": 34.42536539,
+      "pixscale": 0.262,
+      "size": 1200,
+      "bands": "r",
+      "layer": "ls-dr9-north"
+    },
+    "post": false
+  },
+  "utc": "2026-12-18T17:03:40.310301+00:00",
+  "sha256": "99533fd2b34b01e052c6c9353d81523deeec3cb4e9f021941dcd2357e9eac8f3"
+}

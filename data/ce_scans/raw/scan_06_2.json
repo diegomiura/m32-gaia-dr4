@@ -1,0 +1,16 @@
+{
+  "request": {
+    "method": "POST",
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "MAXREC": "100000",
+      "QUERY": "SELECT bjd_fov2,ra_fov2,dec_fov2,scan_angle_fov2 FROM gaiadr4.commanded_scan_law WHERE (ra_fov2 BETWEEN 194.51366874 AND 196.15854996 AND dec_fov2 BETWEEN 39.29168236 AND 40.54168236) OR (ra_fov2 BETWEEN 163.63606146 AND 165.22828873 AND dec_fov2 BETWEEN 37.02342004 AND 38.27342004) OR (ra_fov2 BETWEEN 241.03566669 AND 242.41238648 AND dec_fov2 BETWEEN 23.52570136 AND 24.77570136) OR (ra_fov2 BETWEEN 140.55660319 AND 142.26643218 AND dec_fov2 BETWEEN 41.77405862 AND 43.02405862) OR (ra_fov2 BETWEEN 183.05273272 AND 185.09927816 AND dec_fov2 BETWEEN 51.10368852 AND 52.35368852) OR (ra_fov2 BETWEEN 12.05988153 AND 13.31051642 AND dec_fov2 BETWEEN -1.82573749 AND -0.57573749)"
+    }
+  },
+  "utc": "2026-12-18T17:40:52.836787+00:00",
+  "sha256": "aacfbd20ca430de7120bc8fb836ac65a0760414d7be1c1fdbf74acd462130831",
+  "rows": 4744
+}

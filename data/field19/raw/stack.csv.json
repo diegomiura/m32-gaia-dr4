@@ -1,0 +1,13 @@
+{
+  "request": {
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/stack.csv",
+    "params": {
+      "ra": 197.848188,
+      "dec": 34.42536539,
+      "radius": 0.00027778
+    },
+    "post": false
+  },
+  "utc": "2026-12-18T17:02:49.831911+00:00",
+  "sha256": "28cca2ae48f295df5c04ddee446eda81c0bab719367900b23e742b21e095bdd6"
+}

@@ -1,0 +1,12 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT specObjID,ra,dec,z,zWarning,class FROM SpecObjAll WHERE ra BETWEEN 197.8465 AND 197.8500 AND dec BETWEEN 34.4240 AND 34.4268",
+      "format": "csv"
+    },
+    "post": false
+  },
+  "utc": "2026-12-18T17:06:13.132110+00:00",
+  "sha256": "3936f97a780d0032e963b8b8593aff8ba9ed0dbf3098f9d1af3a84e881253df1"
+}

@@ -1,0 +1,14 @@
+{
+  "request": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/ps1filenames.py",
+    "params": {
+      "ra": 197.848188,
+      "dec": 34.42536539,
+      "filters": "gri",
+      "type": "stack"
+    },
+    "post": false
+  },
+  "utc": "2026-12-18T17:02:49.991237+00:00",
+  "sha256": "b44994c622874c6504208a60d85baed01399a74c1624a44d00f18ef4d401f7bd"
+}

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.4.xsd">
+<RESOURCE type="results">
+
+<INFO name="JOBID" value="9564a1ed-fa7f-11f1-851e-bc97e148b76b-O" ucd="meta.id;meta.query"/>
+<INFO name="JOBNAME" value=""/>
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="QUERY" value="SELECT source_id,ra,dec,ref_epoch,phot_g_mean_mag,bp_rp,astrometry_origin,
+unreliable_astrometry,unreliable_g_photometry,astrometric_params,parallax,parallax_error,
+tentative_parallax_bias,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,
+ipd_frac_high_gof,ipd_frac_multi_peak,ruwe,blended,astrometric_gof_al,visibility_periods_used FROM gaiadr4.gaia_source AS g WHERE 1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,248.95462000,19.66471500,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,249.27772000,19.82914000,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,249.12332000,20.13092500,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,249.08056000,20.58021700,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,247.60266000,18.85228800,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,247.56608000,18.77573000,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,247.80971000,18.88885300,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,247.83995000,19.01484600,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,248.93714000,20.36537600,0.0044444444)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,248.74345000,20.86841700,0.0044444444))" ucd="meta.query"/>
+
+<PARAM name="CITATION" ucd="meta.bib" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia-users/credits">
+<DESCRIPTION>How to cite and acknowledge Gaia:</DESCRIPTION>
+</PARAM>
+<PARAM name="RELEASE" ucd="meta.version" datatype="char" arraysize="*" value="Gaia DR4">
+<DESCRIPTION>Gaia data release</DESCRIPTION>
+</PARAM>
+<PARAM name="HELP" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia-users/archive">
+<DESCRIPTION>Tutorials, documentation, and help:</DESCRIPTION>
+</PARAM>
+<PARAM name="ISSUES" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia-users/known-issues">
+<DESCRIPTION>Known issues in the data:</DESCRIPTION>
+</PARAM>
+<PARAM name="DATA" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia/data-access">
+<DESCRIPTION>Gaia data:</DESCRIPTION>
+</PARAM>
+<PARAM name="TERMS" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/esdc/terms-and-conditions">
+<DESCRIPTION>Terms and conditions for use of Gaia data:</DESCRIPTION>
+</PARAM>
+<PARAM name="HOME" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia">
+<DESCRIPTION>Gaia mission home:</DESCRIPTION>
+</PARAM>
+<PARAM name="PUBLISHER" ucd="meta.id;meta.curation" datatype="char" arraysize="*" value="ESA/Gaia/DPAC">
+<DESCRIPTION>Dataset publisher</DESCRIPTION>
+</PARAM>
+<PARAM name="CREATOR" ucd="meta.ref" datatype="char" arraysize="*" value="Gaia Collaboration">
+<DESCRIPTION>Dataset creator</DESCRIPTION>
+</PARAM>
+
+<COOSYS ID="GAIADR4" epoch="J2017.5" system="ICRS" />
+
+<RESOURCE>
+  <COOSYS ID="t640872-coosys-1" epoch="J2017.5" system="ICRS"/>
+</RESOURCE>
+<TABLE>
+<FIELD ID="SOURCE_ID" datatype="long" name="source_id" ucd="meta.id">
+<DESCRIPTION>Unique source identifier (unique within a particular Data Release)</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="ra" ref="t640872-coosys-1" ucd="pos.eq.ra;meta.main" unit="deg" utype="stc:AstroCoords.Position3D.Value3.C1">
+<DESCRIPTION>Right ascension</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="dec" ref="t640872-coosys-1" ucd="pos.eq.dec;meta.main" unit="deg" utype="stc:AstroCoords.Position3D.Value3.C2">
+<DESCRIPTION>Declination</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="ref_epoch" ucd="meta.ref;time.epoch" unit="yr" utype="stc:AstroCoords.Time.TimeInstant">
+<DESCRIPTION>Reference epoch</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="phot_g_mean_mag" ucd="phot.mag;em.opt" unit="mag">
+<DESCRIPTION>G-band mean magnitude</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="bp_rp" ucd="phot.color;em.opt.B;em.opt.R" unit="mag">
+<DESCRIPTION>BP - RP colour</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="astrometry_origin" ucd="meta.code">
+<DESCRIPTION>Flag indicating which module provided the astrometry for this source</DESCRIPTION>
+</FIELD>
+<FIELD datatype="boolean" name="unreliable_astrometry" ucd="meta.code.status">
+<DESCRIPTION>Unreliable AGIS astrometry</DESCRIPTION>
+</FIELD>
+<FIELD datatype="boolean" name="unreliable_g_photometry" ucd="meta.code.status">
+<DESCRIPTION>Unreliable G-band mean flux</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="astrometric_params" ucd="meta.code.class">
+<DESCRIPTION>Bitwise code describing which astrometric parameters are provided</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="parallax" ucd="pos.parallax.trig" unit="mas">
+<DESCRIPTION>Parallax</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="parallax_error" ucd="stat.error;pos.parallax.trig" unit="mas">
+<DESCRIPTION>Standard error of parallax</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="tentative_parallax_bias" ucd="stat.error.sys;pos.parallax.trig" unit="mas">
+<DESCRIPTION>Parallax bias correction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="pmra" ucd="pos.pm;pos.eq.ra" unit="mas.yr**-1" utype="stc:AstroCoords.Velocity3D.Value3.C1">
+<DESCRIPTION>Proper motion in right ascension direction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="pmdec" ucd="pos.pm;pos.eq.dec" unit="mas.yr**-1" utype="stc:AstroCoords.Velocity3D.Value3.C2">
+<DESCRIPTION>Proper motion in declination direction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="pmra_error" ucd="stat.error;pos.pm;pos.eq.ra" unit="mas.yr**-1" utype="stc:AstroCoords.Velocity3D.Error3.C1">
+<DESCRIPTION>Standard error of proper motion in right ascension direction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="pmdec_error" ucd="stat.error;pos.pm;pos.eq.dec" unit="mas.yr**-1" utype="stc:AstroCoords.Velocity3D.Error3.C2">
+<DESCRIPTION>Standard error of proper motion in declination direction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="pmra_pmdec_corr" ucd="stat.correlation">
+<DESCRIPTION>Correlation between proper motion in RA and proper motion in Dec</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="ipd_frac_high_gof" ucd="stat.value">
+<DESCRIPTION>Percent of successful-IPD windows with only one peak but high GoF</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="ipd_frac_multi_peak" ucd="stat.value">
+<DESCRIPTION>Percent of successful-IPD windows with more than one peak</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="ruwe" ucd="stat.error">
+<DESCRIPTION>Renormalised unit weight error</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="blended" ucd="meta.code.status">
+<DESCRIPTION>Source update flag indicating use of blended transits</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="astrometric_gof_al" ucd="stat.fit.goodness">
+<DESCRIPTION>Goodness of fit statistic of model wrt along-scan observations</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="visibility_periods_used" ucd="meta.number">
+<DESCRIPTION>Number of visibility periods used in Astrometric solution</DESCRIPTION>
+</FIELD>
+<DATA>
+<BINARY2>
+<STREAM encoding='base64'>
+AT/IPf+5AQASUgBAbvn6zjippUAy48m0p7IuQJ+GAAAAAABBqRseP5yCcAAAABVh
+bGxfc291cmNlX2FzdHJvbWV0cnkgRgADf/gAAAAAAAB/wAAAf/gAAAAAAAB/+AAA
+AAAAAH/4AAAAAAAAf8AAAH/AAAB/wAAAAAAAAH/AAAAAAD/NozUABwAAAD3/nrgA
+BfIAQG7yGUntljtAMsV8LqdOHkCfhgAAAAAAQZr+qEA0MugAAAAVYWxsX3NvdXJj
+ZV9hc3Ryb21ldHJ5RkYAXz/8bzDBGHB6Pldkgr+kIj0DLdI+v/r4JlNCvHtAJ7YC
+FHMYWj3kQEE9vhXyvhrSlAAAAAA/f+OoAAA69hf+ACkAAAASAK+wABUEgEBvF6oA
+LZ2aQDTeZGjC/ZhAn4YAAAAAAEGUq0Q/S50AAAAAFWFsbF9zb3VyY2VfYXN0cm9t
+ZXRyeUZGAF8/kyoX+23QNz3cdkS/p2E2B1/U0cAJeXrcsKeHwAnqxpGSOrI9PXV2
+PU/okb2w9FAAAAAAP4Et7AAAPtlemQArAAAAP1WzeAADTABAbyPZThpQckA0IasA
+L2+sQJ+GAAAAAABBl4o2P+GiUAAAABVhbGxfc291cmNlX2FzdHJvbWV0cnlGRgBf
+P9z+KoRb8P8+CCpAv6WouyVjRbFAEs95YmGFzMAWN3I5ovO/PV/Mkz1xdsy+TCtv
+AAAAAD96IhwAAL+Inf8AKg==
+</STREAM>
+</BINARY2>
+</DATA>
+</TABLE>
+</RESOURCE>
+<RESOURCE type="meta" utype="adhoc:service" name="ancillary">
+    <DESCRIPTION>Retrieve DataLink file containing ancillary data for source</DESCRIPTION>
+    <PARAM name="standardID" datatype="char" arraysize="*" value="ivo://ivoa.net/std/DataLink#links-1.0"/>
+    <PARAM name="accessURL" datatype="char" arraysize="*" value="https://gea.esac.esa.int/data-server/datalink/links"/>
+    <PARAM name="contentType" datatype="char" arraysize="*" value="application/x-votable+xml;content=datalink"/>
+    <GROUP name="inputParams">
+        <PARAM name="ID"  datatype="long"  value="" ref="SOURCE_ID"/>
+        <PARAM name="RELEASE" datatype="char" arraysize="*" value="Gaia DR4"/>
+    </GROUP>
+</RESOURCE>
+</VOTABLE>

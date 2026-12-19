@@ -1,0 +1,14 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/ImgCutout/getjpeg",
+    "params": {
+      "ra": "18.25104498",
+      "dec": "15.48935102",
+      "scale": "0.16",
+      "width": 240,
+      "height": 240
+    }
+  },
+  "sha256": "e66dad12a398c43ead4f08f4a5cfa65c6040669dee1cea0cb740656dddf1f039",
+  "utc": "2026-12-17T22:07:35.987807+00:00"
+}

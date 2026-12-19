@@ -1,0 +1,15 @@
+{
+  "request": {
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/mean.csv",
+    "params": {
+      "ra": 197.848188,
+      "dec": 34.42536539,
+      "radius": 0.058,
+      "columns": "[objID,raMean,decMean,nDetections,rMeanPSFMag,iMeanPSFMag,gMeanPSFMag]",
+      "nDetections.gte": 5
+    },
+    "post": false
+  },
+  "utc": "2026-12-18T17:07:48.250511+00:00",
+  "sha256": "482fe806d31b56e6660be1809c425f122d9707140bbc16023cb4fd680ea7f187"
+}

@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT q.hostfield,p.objID,p.ra,p.dec,p.type,p.clean,p.psfMag_g,p.psfMag_r,p.psfMag_i,p.psfMagErr_g,p.psfMagErr_r,p.psfMagErr_i,p.extinction_g,p.extinction_r,p.extinction_i,p.mjd,p.cModelMag_r,f.psfWidth_r\nFROM (VALUES (1,233.843550295E0,25.297130483E0,8.10501689E0),(2,160.461415408E0,38.716805062E0,7.85763730E0),(3,229.742384499E0,20.815375236E0,6.94564560E0),(4,172.281969338E0,21.586020638E0,6.48684203E0),(5,176.058210939E0,33.514508725E0,8.71582733E0),(6,161.918683716E0,38.931580509E0,7.94721474E0),(7,224.067507535E0,20.522389705E0,6.60259966E0),(8,223.702272193E0,25.792499665E0,6.23303774E0),(9,175.636868025E0,26.488879217E0,9.06038885E0),(10,224.370954976E0,45.845502962E0,7.63801061E0),(11,215.380541884E0,23.948306085E0,6.04346395E0),(12,212.768870927E0,25.697966000E0,8.64413362E0)) AS q(hostfield,myra,mydec,radius)\nCROSS APPLY dbo.fGetNearbyObjEq(q.myra,q.mydec,q.radius) n JOIN PhotoObj p ON n.objID=p.objID JOIN Field f ON p.fieldID=f.fieldID\nWHERE p.mode=1 AND p.type=6 AND p.psfMag_r BETWEEN 0 AND 22.5",
+      "format": "csv"
+    }
+  },
+  "sha256": "344d42ffaa70f9f019ebb3a834e50f5e59f087d2ddfdc8418c2728bd1331621d",
+  "utc": "2026-12-17T21:49:00.794086+00:00"
+}

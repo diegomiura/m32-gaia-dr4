@@ -1,0 +1,8 @@
+# Exploratory comparison with the 61 published cEs
+
+The field 19 result was known before this analysis. I fixed the comparison sample and the following summaries before retrieving the 61 light curves. This is a local planning note.
+
+* Include every unique Gaia ID with usable astrometry in validation/output/ce_window.csv. The 61 systems are the same CZ15 controls as in the manuscript. Keep losses visible. Require no variability flag or image-fit cut.
+* Use the same reported G magnitudes, closest pointing within 120 s, commanded scan angle modulo 180 degrees and unweighted fit as for field 19. Retain repeated visits. For each source compare the fitted peak-to-peak amplitude, in-sample R squared and out-of-sample reduction of squared error relative to the training mean, leaving out groups separated by gaps exceeding one day. Record counts, angle matches and rank diagnostics. A singular model or training fold makes the relevant statistic unavailable.
+* Report the distributions, the counts at least as high as the unrounded field 19 value for each metric and jointly for amplitude and R squared, and the count with improved held-out prediction. These are descriptive comparisons with that source, without a new detection threshold or membership probability. Check fit sensitivity to requiring eight or more G measurements per transit as for field 19. Compare the result with the eight existing local stars, recognizing the differences in selection, magnitude and scan coverage.
+* Apply no new criteria to the host search. Do not infer completeness, physical radii or a false-positive rate from this comparison. No new selection on the published sample after inspecting the light curves.

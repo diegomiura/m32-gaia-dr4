@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT q.idx,p.objID,p.ra,p.dec,p.type,p.clean,p.mjd,p.psfMag_g,p.psfMag_r,p.psfMag_i,p.extinction_g,p.extinction_r,p.extinction_i,p.psfMagErr_g,p.psfMagErr_r,p.psfMagErr_i,p.modelMag_g,p.modelMag_r,p.cModelMag_r,p.petroR50_r,f.psfWidth_r,s.specObjID,s.z AS specz,s.zWarning,s.class,s.snMedian,s.ra AS spec_ra,s.dec AS spec_dec,p.fieldID,f.muStart,f.muEnd,f.nuStart,f.nuEnd,r.node,r.incl\nFROM (VALUES (216,68.400500000E0,-13.245138889E0),(217,68.410625000E0,-13.263750000E0),(218,139.949458333E0,33.768000000E0),(219,167.446083333E0,21.780166667E0),(220,192.224625000E0,-41.318277778E0),(221,194.847541667E0,27.919555556E0),(222,194.926250000E0,27.924722222E0),(223,201.994625000E0,-31.493750000E0),(224,203.420250000E0,-31.668972222E0),(225,228.209416667E0,7.439416667E0),(226,229.172000000E0,7.001694444E0),(227,354.606166667E0,27.030583333E0),(228,354.622125000E0,27.040305556E0),(229,146.871666667E0,14.212583333E0),(230,152.042916667E0,2.463388889E0),(231,241.405000000E0,14.411472222E0),(232,117.918333333E0,50.184055556E0),(233,50.137083333E0,41.574111111E0)) AS q(idx,x,y) CROSS APPLY dbo.fGetNearbyObjEq(q.x,q.y,0.24) n\nJOIN PhotoObj p ON n.objID=p.objID JOIN Field f ON p.fieldID=f.fieldID JOIN Frame r ON p.fieldID=r.fieldID\nLEFT JOIN SpecObj s ON p.objID=s.bestObjID WHERE p.mode=1",
+      "format": "csv"
+    }
+  },
+  "sha256": "358e1703680676938b7441392ca7490ac023f291807f279f4a14b955598a648b",
+  "utc": "2026-12-18T01:04:25.226715+00:00"
+}

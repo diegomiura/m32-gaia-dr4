@@ -1,0 +1,6 @@
+{
+  "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch?cmd=SELECT+s.specObjID%2Cs.ra%2Cs.dec%2Cs.class%2Cs.z%2Cs.zWarning%2Cs.snMedian%0AFROM+dbo.fGetNearbySpecObjEq%28193.814721%2C2.8966172%2C75%29+n%0AJOIN+SpecObj+s+ON+s.specObjID%3Dn.specObjID%0AWHERE+s.class+IN+%28%27STAR%27%2C%27QSO%27%29+AND+s.zWarning%3D0&format=csv",
+  "payload": null,
+  "sha256": "e46500dc005006c4e5fae722859f5941148011cd38d4c7dd5d0ff4839e0f8ff5",
+  "utc": "2026-12-12T18:34:00.227867+00:00"
+}

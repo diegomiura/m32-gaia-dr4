@@ -1,0 +1,11 @@
+{
+  "url": "https://mast.stsci.edu/api/v0.1/caom/cone",
+  "params": {
+    "ra": 44.42375,
+    "dec": 6.03863889,
+    "radius": 0.0003,
+    "format": "json"
+  },
+  "sha256": "c0937d1d0dc60e42351bdaea82ddb01e53997ecdc4baccc18ac1955860dc8ffc",
+  "utc": "2026-12-17T22:09:47.213670+00:00"
+}

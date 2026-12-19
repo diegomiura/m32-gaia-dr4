@@ -1,0 +1,4 @@
+projcell subcell ra dec filter mjd type filename shortname badflag
+2051 67 197.848188 34.42536539 g 0.0 stack /rings.v3.skycell/2051/067/rings.v3.skycell.2051.067.stk.g.unconv.fits rings.v3.skycell.2051.067.stk.g.unconv.fits 0
+2051 67 197.848188 34.42536539 i 0.0 stack /rings.v3.skycell/2051/067/rings.v3.skycell.2051.067.stk.i.unconv.fits rings.v3.skycell.2051.067.stk.i.unconv.fits 0
+2051 67 197.848188 34.42536539 r 0.0 stack /rings.v3.skycell/2051/067/rings.v3.skycell.2051.067.stk.r.unconv.fits rings.v3.skycell.2051.067.stk.r.unconv.fits 0

@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT q.idx,p.objID,p.ra,p.dec,p.mode,p.type,p.clean,p.mjd,p.run,p.camcol,p.field,\np.psfMag_r,p.cModelMag_r,dbo.fPhotoFlagsN(p.flags) AS names,dbo.fPhotoFlagsN(p.flags_r) AS rflags,f.psfWidth_r\nFROM (VALUES (258,55.876100000E0,-7.585400000E0),(259,144.311400000E0,37.291800000E0),(260,146.212600000E0,12.512300000E0),(261,159.827300000E0,17.188100000E0)) AS q(idx,x,y) CROSS APPLY dbo.fGetNearbyObjAllEq(q.x,q.y,0.05) n\nJOIN PhotoObjAll p ON p.objID=n.objID JOIN Field f ON p.fieldID=f.fieldID",
+      "format": "csv"
+    }
+  },
+  "sha256": "e5a3cd6999eba9ca2cd5eb755357e0f9b8ffef93f218b9da2ae0af10a0830ebc",
+  "utc": "2026-12-18T01:13:28.837870+00:00"
+}

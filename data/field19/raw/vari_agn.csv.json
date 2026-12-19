@@ -1,0 +1,15 @@
+{
+  "request": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "MAXREC": "2000",
+      "QUERY": "SELECT * FROM gaiadr4.vari_agn WHERE source_id=1467818890319461120"
+    },
+    "post": true
+  },
+  "utc": "2026-12-18T17:04:29.396225+00:00",
+  "sha256": "1e7d69123cededc07ac4ff8b554001c1d95321e225ec0561e1f4fcc58b8651bb"
+}

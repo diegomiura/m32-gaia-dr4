@@ -1,0 +1,15 @@
+{
+  "request": {
+    "url": "https://hla.stsci.edu/cgi-bin/fitscut.cgi",
+    "params": {
+      "red": "hst_05927_02_wfpc2_f791w_wf",
+      "RA": 44.42375,
+      "Dec": 6.03863889,
+      "size": 192,
+      "output_size": 384,
+      "AutoscaleMax": 99.97
+    }
+  },
+  "sha256": "51ca2c0dd19248420af6e230ee6b3ee58bca15e982c9e9f4160ae1724d7806ae",
+  "utc": "2026-12-17T22:10:16.974313+00:00"
+}

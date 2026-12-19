@@ -1,0 +1,15 @@
+{
+  "request": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "MAXREC": "2000",
+      "QUERY": "SELECT * FROM gaiadr3.gaia_source WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',197.848188,34.42536539,0.0005))"
+    },
+    "post": true
+  },
+  "utc": "2026-12-18T17:03:04.681205+00:00",
+  "sha256": "63724b264a56c8481864e9484f4bd1e87d004ae739698096360138c2767f9171"
+}

@@ -1,0 +1,13 @@
+{
+  "request": {
+    "url": "https://datalab.noirlab.edu/query/query",
+    "params": {
+      "sql": "SELECT ls_id,release,ra,dec,type,ref_cat,ref_id,flux_g,flux_r,flux_z,psfsize_r,shape_r,maskbits,nobs_r FROM ls_dr10.tractor WHERE q3c_radial_query(ra,dec,229.7554043,20.83047101,0.003) OR q3c_radial_query(ra,dec,197.848188,34.42536539,0.003)",
+      "ofmt": "csv",
+      "async": "False"
+    },
+    "post": false
+  },
+  "sha256": "1eb26f0013206b405287b0c0900604b47b657e8e12f802f3c8703e0ff4087137",
+  "utc": "2026-12-18T04:42:50.868935+00:00"
+}

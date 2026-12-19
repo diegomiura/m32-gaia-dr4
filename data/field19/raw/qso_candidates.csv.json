@@ -1,0 +1,15 @@
+{
+  "request": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "MAXREC": "2000",
+      "QUERY": "SELECT * FROM gaiadr4.qso_candidates WHERE source_id=1467818890319461120"
+    },
+    "post": true
+  },
+  "utc": "2026-12-18T17:04:26.406686+00:00",
+  "sha256": "988bf8440b7394a73bd43239e07b6948047556b05e52b1abe6605b16b4e7d5d3"
+}

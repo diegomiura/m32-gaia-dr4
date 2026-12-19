@@ -1,0 +1,287 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<VOTABLE version="1.4" xmlns="http://www.ivoa.net/xml/VOTable/v1.3" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://www.ivoa.net/xml/VOTable/v1.3 http://www.ivoa.net/xml/VOTable/votable-1.4.xsd">
+<RESOURCE type="results">
+
+<INFO name="JOBID" value="81aea217-fa63-11f1-851e-bc97e148b76b-O" ucd="meta.id;meta.query"/>
+<INFO name="JOBNAME" value=""/>
+<INFO name="QUERY_STATUS" value="OK"/>
+<INFO name="QUERY" value="SELECT source_id,ra,dec,ref_epoch,phot_g_mean_mag,bp_rp,astrometry_origin,
+unreliable_astrometry,unreliable_g_photometry,astrometric_params,parallax,parallax_error,
+tentative_parallax_bias,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,
+ipd_frac_high_gof,ipd_frac_multi_peak,ruwe,blended FROM gaiadr4.gaia_source AS g WHERE 1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,228.28467000,7.63978000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,230.22650000,7.89419000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,230.38516000,7.72566000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,230.43575000,7.80917000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,232.43116000,7.54203000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,227.84091000,44.48494000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,243.62610000,35.08208000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,243.16994000,29.51317000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,251.70802000,22.90125000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,228.98272000,43.88959000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,232.22585000,42.59499000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,172.90267000,49.00143000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,173.70424000,49.08137000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,174.21590000,49.09145000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,156.73654000,46.92428000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,166.01835000,45.27194000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,127.07830000,30.39318000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,187.53195000,47.03885000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,187.53268000,47.01861000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,188.83654000,47.30996000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,188.71816000,47.76019000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,188.82600000,47.72697000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,189.44401000,47.76410000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,195.79278000,47.38112000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,220.64063000,41.82935000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,153.46117000,-0.85553000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,211.89551000,-0.97078000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,151.48055000,0.65220000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,182.62970000,0.67278000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,228.02081000,0.65506000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,195.11394000,28.00929000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,195.07869000,28.00932000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,195.19862000,28.09277000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,194.84753000,27.91959000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,194.87220000,27.94189000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,194.90498000,27.97221000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,194.85990000,27.98843000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,194.99960000,27.98940000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,194.91344000,27.99852000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,194.07849000,27.86737000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,193.00710000,27.58707000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,195.87065000,28.01165000,0.0011111111)) OR
+1=CONTAINS(POINT(&#039;ICRS&#039;,g.ra,g.dec),CIRCLE(&#039;ICRS&#039;,195.38512000,27.86547000,0.0011111111))" ucd="meta.query"/>
+
+<PARAM name="CITATION" ucd="meta.bib" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia-users/credits">
+<DESCRIPTION>How to cite and acknowledge Gaia:</DESCRIPTION>
+</PARAM>
+<PARAM name="RELEASE" ucd="meta.version" datatype="char" arraysize="*" value="Gaia DR4">
+<DESCRIPTION>Gaia data release</DESCRIPTION>
+</PARAM>
+<PARAM name="HELP" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia-users/archive">
+<DESCRIPTION>Tutorials, documentation, and help:</DESCRIPTION>
+</PARAM>
+<PARAM name="ISSUES" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia-users/known-issues">
+<DESCRIPTION>Known issues in the data:</DESCRIPTION>
+</PARAM>
+<PARAM name="DATA" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia/data-access">
+<DESCRIPTION>Gaia data:</DESCRIPTION>
+</PARAM>
+<PARAM name="TERMS" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/esdc/terms-and-conditions">
+<DESCRIPTION>Terms and conditions for use of Gaia data:</DESCRIPTION>
+</PARAM>
+<PARAM name="HOME" ucd="meta.ref.url" datatype="char" arraysize="*" value="https://www.cosmos.esa.int/web/gaia">
+<DESCRIPTION>Gaia mission home:</DESCRIPTION>
+</PARAM>
+<PARAM name="PUBLISHER" ucd="meta.id;meta.curation" datatype="char" arraysize="*" value="ESA/Gaia/DPAC">
+<DESCRIPTION>Dataset publisher</DESCRIPTION>
+</PARAM>
+<PARAM name="CREATOR" ucd="meta.ref" datatype="char" arraysize="*" value="Gaia Collaboration">
+<DESCRIPTION>Dataset creator</DESCRIPTION>
+</PARAM>
+
+<COOSYS ID="GAIADR4" epoch="J2017.5" system="ICRS" />
+
+<RESOURCE>
+  <COOSYS ID="t583627-coosys-1" epoch="J2017.5" system="ICRS"/>
+</RESOURCE>
+<TABLE>
+<FIELD ID="SOURCE_ID" datatype="long" name="source_id" ucd="meta.id">
+<DESCRIPTION>Unique source identifier (unique within a particular Data Release)</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="ra" ref="t583627-coosys-1" ucd="pos.eq.ra;meta.main" unit="deg" utype="stc:AstroCoords.Position3D.Value3.C1">
+<DESCRIPTION>Right ascension</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="dec" ref="t583627-coosys-1" ucd="pos.eq.dec;meta.main" unit="deg" utype="stc:AstroCoords.Position3D.Value3.C2">
+<DESCRIPTION>Declination</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="ref_epoch" ucd="meta.ref;time.epoch" unit="yr" utype="stc:AstroCoords.Time.TimeInstant">
+<DESCRIPTION>Reference epoch</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="phot_g_mean_mag" ucd="phot.mag;em.opt" unit="mag">
+<DESCRIPTION>G-band mean magnitude</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="bp_rp" ucd="phot.color;em.opt.B;em.opt.R" unit="mag">
+<DESCRIPTION>BP - RP colour</DESCRIPTION>
+</FIELD>
+<FIELD arraysize="*" datatype="char" name="astrometry_origin" ucd="meta.code">
+<DESCRIPTION>Flag indicating which module provided the astrometry for this source</DESCRIPTION>
+</FIELD>
+<FIELD datatype="boolean" name="unreliable_astrometry" ucd="meta.code.status">
+<DESCRIPTION>Unreliable AGIS astrometry</DESCRIPTION>
+</FIELD>
+<FIELD datatype="boolean" name="unreliable_g_photometry" ucd="meta.code.status">
+<DESCRIPTION>Unreliable G-band mean flux</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="astrometric_params" ucd="meta.code.class">
+<DESCRIPTION>Bitwise code describing which astrometric parameters are provided</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="parallax" ucd="pos.parallax.trig" unit="mas">
+<DESCRIPTION>Parallax</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="parallax_error" ucd="stat.error;pos.parallax.trig" unit="mas">
+<DESCRIPTION>Standard error of parallax</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="tentative_parallax_bias" ucd="stat.error.sys;pos.parallax.trig" unit="mas">
+<DESCRIPTION>Parallax bias correction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="pmra" ucd="pos.pm;pos.eq.ra" unit="mas.yr**-1" utype="stc:AstroCoords.Velocity3D.Value3.C1">
+<DESCRIPTION>Proper motion in right ascension direction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="double" name="pmdec" ucd="pos.pm;pos.eq.dec" unit="mas.yr**-1" utype="stc:AstroCoords.Velocity3D.Value3.C2">
+<DESCRIPTION>Proper motion in declination direction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="pmra_error" ucd="stat.error;pos.pm;pos.eq.ra" unit="mas.yr**-1" utype="stc:AstroCoords.Velocity3D.Error3.C1">
+<DESCRIPTION>Standard error of proper motion in right ascension direction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="pmdec_error" ucd="stat.error;pos.pm;pos.eq.dec" unit="mas.yr**-1" utype="stc:AstroCoords.Velocity3D.Error3.C2">
+<DESCRIPTION>Standard error of proper motion in declination direction</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="pmra_pmdec_corr" ucd="stat.correlation">
+<DESCRIPTION>Correlation between proper motion in RA and proper motion in Dec</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="ipd_frac_high_gof" ucd="stat.value">
+<DESCRIPTION>Percent of successful-IPD windows with only one peak but high GoF</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="ipd_frac_multi_peak" ucd="stat.value">
+<DESCRIPTION>Percent of successful-IPD windows with more than one peak</DESCRIPTION>
+</FIELD>
+<FIELD datatype="float" name="ruwe" ucd="stat.error">
+<DESCRIPTION>Renormalised unit weight error</DESCRIPTION>
+</FIELD>
+<FIELD datatype="short" name="blended" ucd="meta.code.status">
+<DESCRIPTION>Source update flag indicating use of blended transits</DESCRIPTION>
+</FIELD>
+<DATA>
+<BINARY2>
+<STREAM encoding='base64'>
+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
+</STREAM>
+</BINARY2>
+</DATA>
+</TABLE>
+</RESOURCE>
+<RESOURCE type="meta" utype="adhoc:service" name="ancillary">
+    <DESCRIPTION>Retrieve DataLink file containing ancillary data for source</DESCRIPTION>
+    <PARAM name="standardID" datatype="char" arraysize="*" value="ivo://ivoa.net/std/DataLink#links-1.0"/>
+    <PARAM name="accessURL" datatype="char" arraysize="*" value="https://gea.esac.esa.int/data-server/datalink/links"/>
+    <PARAM name="contentType" datatype="char" arraysize="*" value="application/x-votable+xml;content=datalink"/>
+    <GROUP name="inputParams">
+        <PARAM name="ID"  datatype="long"  value="" ref="SOURCE_ID"/>
+        <PARAM name="RELEASE" datatype="char" arraysize="*" value="Gaia DR4"/>
+    </GROUP>
+</RESOURCE>
+</VOTABLE>

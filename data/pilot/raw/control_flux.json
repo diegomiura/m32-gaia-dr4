@@ -1,0 +1,14 @@
+{
+  "request": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "LANG": "ADQL",
+      "REQUEST": "doQuery",
+      "FORMAT": "votable",
+      "MAXREC": "100",
+      "QUERY": "SELECT source_id,phot_g_mean_mag,phot_g_mean_flux,phot_g_mean_flux_error,phot_g_n_obs,unreliable_g_photometry FROM gaiadr4.gaia_source WHERE source_id IN (2591251183830634496,7097416277066240)"
+    }
+  },
+  "sha256": "9649c361aad6e2450e2818640c04ac7e295904f2a488fef783eccfda144f9db9",
+  "utc": "2026-12-17T22:12:25.378666+00:00"
+}

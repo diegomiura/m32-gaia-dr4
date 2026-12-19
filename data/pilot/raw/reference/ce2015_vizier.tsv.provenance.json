@@ -1,0 +1,7 @@
+{
+  "file": "ce2015_vizier.tsv",
+  "sha256": "ecadd01d078df10c24da777f52c2ed0d608ef13b397ef170645aac054768d95d",
+  "recorded_utc": "2026-11-10T20:05:50.779816+00:00",
+  "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/other/Sci/348.418/tables1&-out.all=1&-out.add=_RAJ2000,_DEJ2000&-out.max=unlimited",
+  "note": "Raw file downloaded during initial setup; provenance recorded on first notebook run."
+}

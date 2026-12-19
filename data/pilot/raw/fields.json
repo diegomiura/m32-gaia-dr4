@@ -1,0 +1,14 @@
+{
+  "request": {
+    "url": "https://gea.esac.esa.int/tap-server/tap/sync",
+    "params": {
+      "LANG": "ADQL",
+      "REQUEST": "doQuery",
+      "FORMAT": "votable",
+      "MAXREC": "100000",
+      "QUERY": "SELECT source_id,ra,dec,ref_epoch,phot_g_mean_mag,bp_rp,astrometry_origin,\nunreliable_astrometry,unreliable_g_photometry,astrometric_params,parallax,parallax_error,\ntentative_parallax_bias,pmra,pmdec,pmra_error,pmdec_error,pmra_pmdec_corr,\nipd_frac_high_gof,ipd_frac_multi_peak,ruwe,blended FROM gaiadr4.gaia_source AS g WHERE 1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',233.843550295,25.297130483,0.1350836148)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',160.461415408,38.716805062,0.1309606217)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',229.742384499,20.815375236,0.1157607600)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',172.281969338,21.586020638,0.1081140339)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',176.058210939,33.514508725,0.1452637889)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',161.918683716,38.931580509,0.1324535791)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',224.067507535,20.522389705,0.1100433277)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',223.702272193,25.792499665,0.1038839623)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',175.636868025,26.488879217,0.1510064808)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',224.370954976,45.845502962,0.1273001768)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',215.380541884,23.948306085,0.1007243992)) OR\n1=CONTAINS(POINT('ICRS',g.ra,g.dec),CIRCLE('ICRS',212.768870927,25.697966000,0.1440688936))"
+    }
+  },
+  "sha256": "e40b13daad01b131d2a58109d2edef16c2cc5a97293029244edeec9cd50fe845",
+  "utc": "2026-12-17T21:48:59.699085+00:00"
+}

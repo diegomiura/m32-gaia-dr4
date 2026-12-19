@@ -1,0 +1,15 @@
+{
+  "request": {
+    "method": "GET",
+    "url": "https://gea.esac.esa.int/data-server/data",
+    "params": {
+      "RETRIEVAL_TYPE": "EPOCH_PHOTOMETRY",
+      "ID": "1547952740861763712",
+      "RELEASE": "Gaia DR4",
+      "FORMAT": "csv"
+    }
+  },
+  "utc": "2026-12-18T17:43:36.655840+00:00",
+  "sha256": "313ad6f42f3bce113adb391fa2d4108877868cb361324fdd185c98d89e3c1866",
+  "rows": 103
+}

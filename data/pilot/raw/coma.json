@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT q.row_id,p.objID,p.ra,p.dec,p.type,p.clean,p.psfMag_r,p.modelMag_r,p.fiber2Mag_r,p.fiberMag_r,p.extinction_r,p.petroR50_r,p.petroMag_r,p.modelMag_g,p.modelMag_i\nFROM (VALUES (195,195.11394000E0,28.00929000E0),(196,195.07869000E0,28.00932000E0),(197,195.19862000E0,28.09277000E0),(198,194.84753000E0,27.91959000E0),(199,194.87220000E0,27.94189000E0),(200,194.90498000E0,27.97221000E0),(201,194.85990000E0,27.98843000E0),(202,194.99960000E0,27.98940000E0),(203,194.91344000E0,27.99852000E0),(204,194.07849000E0,27.86737000E0),(205,193.00710000E0,27.58707000E0),(206,195.87065000E0,28.01165000E0),(207,195.38512000E0,27.86547000E0)) AS q(row_id,myra,mydec) CROSS APPLY dbo.fGetNearbyObjEq(q.myra,q.mydec,0.05) n JOIN PhotoObj p ON n.objID=p.objID WHERE p.mode=1",
+      "format": "csv"
+    }
+  },
+  "sha256": "3b480d3481705b2ba9caaf3ce014318f6587dded4d652906f2b50a336d4346d4",
+  "utc": "2026-12-17T21:47:04.165934+00:00"
+}

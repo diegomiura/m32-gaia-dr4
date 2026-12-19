@@ -1,0 +1,12 @@
+stage,host,sky
+SDSS primary point sources,598,558
+footprint + bright-star mask,574,535
+clean photometry,264,265
+colors + inferred luminosity,66,61
+Gaia within 1 arcsec,66,61
+unique to 2 arcsec,66,56
+reliable G <= 20.5,54,52
+reliable astrometry,54,52
+motion compatible,0,0
+no spectral conflict or known cE,0,0
+above stellar p95,0,0

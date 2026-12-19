@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT s.specObjID,s.z AS specz,s.zWarning,s.class,s.snMedian,s.ra AS spec_ra,s.dec AS spec_dec,p.objID,p.ra,p.dec,p.type,p.clean,p.mjd,p.psfMag_g,p.psfMag_r,p.psfMag_i,p.extinction_g,p.extinction_r,p.extinction_i,p.psfMagErr_g,p.psfMagErr_r,p.psfMagErr_i,p.modelMag_g,p.modelMag_r,p.cModelMag_r,p.petroR50_r,f.psfWidth_r FROM dbo.fGetNearbySpecObjEq(245.0000000,22.0000000,30.0) n\nJOIN SpecObj s ON s.specObjID=n.specObjID JOIN PhotoObj p ON p.objID=s.bestObjID JOIN Field f ON p.fieldID=f.fieldID\nWHERE s.zWarning=0 AND p.mode=1 AND s.class IN ('STAR','QSO','GALAXY')",
+      "format": "csv"
+    }
+  },
+  "sha256": "0cd53ce779b54a33083179fbb36084449dee961a67ffbaa530eade9e13dd094f",
+  "utc": "2026-12-18T01:04:34.003760+00:00"
+}

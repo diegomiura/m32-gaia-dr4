@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT q.idx,p.objID,p.ra,p.dec,p.type,p.clean,p.petroMag_r,p.extinction_r,p.petroR90_r,p.modelMag_g,p.modelMag_r,p.extinction_g,p.psfMag_r,s.specObjID,s.z,s.zWarning,s.class\nFROM (VALUES (2,18.251000000E0,15.489305556E0),(48,44.423750000E0,6.038638889E0)) AS q(idx,x,y) CROSS APPLY dbo.fGetNearbyObjEq(q.x,q.y,1.5) n\nJOIN PhotoObj p ON p.objID=n.objID LEFT JOIN SpecObj s ON s.bestObjID=p.objID\nWHERE p.mode=1 AND (p.petroMag_r<17 OR p.psfMag_r<14 OR n.distance<0.05)",
+      "format": "csv"
+    }
+  },
+  "sha256": "22b532e130be8653fd625f47948382aa27621cef4041ec557818fba55bc1a362",
+  "utc": "2026-12-17T22:07:36.606568+00:00"
+}

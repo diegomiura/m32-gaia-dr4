@@ -1,0 +1,1 @@
+targetid,ra,dec,spectype,z,zerr,zwarn,zcat_primary,deltachi2

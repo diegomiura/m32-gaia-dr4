@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT s.specObjID,s.class,s.zWarning,s.bestObjID,p.objID,p.mode,p.type,p.clean,p.ra,p.dec,\np.psfMag_g,p.psfMag_r,p.psfMag_i,p.extinction_g,p.extinction_r,p.extinction_i,p.psfMagErr_g,p.psfMagErr_r,p.psfMagErr_i\nFROM SpecObj s LEFT JOIN PhotoObjAll p ON p.objID=s.bestObjID\nWHERE s.specObjID IN (4572320293578889216,1786927446700877824)",
+      "format": "csv"
+    }
+  },
+  "sha256": "a88fdcb1e728c2327b67d965de147e003a8e11991be3dd5a5cf0fc3d206804e1",
+  "utc": "2026-12-18T19:43:57.951192+00:00"
+}

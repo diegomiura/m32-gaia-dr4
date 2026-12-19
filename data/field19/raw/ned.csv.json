@@ -1,0 +1,14 @@
+{
+  "request": {
+    "url": "https://ned.ipac.caltech.edu/tap/sync",
+    "params": {
+      "REQUEST": "doQuery",
+      "LANG": "ADQL",
+      "FORMAT": "csv",
+      "QUERY": "SELECT TOP 200 * FROM NEDTAP.objdir WHERE 1=CONTAINS(POINT('ICRS',ra,dec),CIRCLE('ICRS',197.848188,34.42536539,0.01))"
+    },
+    "post": false
+  },
+  "utc": "2026-12-18T17:03:38.335428+00:00",
+  "sha256": "9da0ef4e284a93c3d0a7477151873e34255771962eb4eae7e4c53f3a5de55cb6"
+}

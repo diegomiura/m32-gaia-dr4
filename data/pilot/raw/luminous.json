@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://skyserver.sdss.org/dr18/SkyServerWS/SearchTools/SqlSearch",
+    "params": {
+      "cmd": "SELECT s.specObjID,p.objID,p.ra,p.dec,s.z,p.petroMag_r,p.extinction_r,p.petroR90_r,p.modelMag_g,p.modelMag_r,p.extinction_g\nFROM SpecObj s JOIN PhotoObj p ON p.objID=s.bestObjID\nWHERE s.class='GALAXY' AND s.zWarning=0 AND s.z BETWEEN 0.030 AND 0.050\nAND s.ra BETWEEN 160 AND 235 AND s.dec BETWEEN 18 AND 47\nAND p.mode=1 AND p.type=3 AND p.clean=1 AND p.petroMag_r BETWEEN 10 AND 14.6\nAND p.petroR90_r BETWEEN 1 AND 70",
+      "format": "csv"
+    }
+  },
+  "sha256": "0723cf50dfcb4522b95acaeb1fbc1c4ecad99d8ecd04872ae16aa73c75dfa04f",
+  "utc": "2026-12-17T21:48:45.672764+00:00"
+}

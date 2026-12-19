@@ -1,0 +1,12 @@
+{
+  "request": {
+    "url": "https://datalab.noirlab.edu/query/query",
+    "params": {
+      "sql": "SELECT targetid,mean_fiber_ra AS ra,mean_fiber_dec AS dec,spectype,z,zerr,zwarn,zcat_primary,deltachi2 FROM desi_dr1.zpix WHERE zcat_primary AND (q3c_radial_query(mean_fiber_ra,mean_fiber_dec,197.8481880,34.4253654,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,174.5198351,33.8707120,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,174.7140682,33.9661322,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,174.7629930,33.9174175,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,202.3240706,29.7486755,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,224.6032287,44.9098632,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,224.7824317,44.8579068,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,224.7067810,44.8705347,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,201.1342059,30.9868910,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,226.1486350,23.3023357,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,206.2651162,23.2362649,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,160.8851716,19.0247485,0.003) OR q3c_radial_query(mean_fiber_ra,mean_fiber_dec,212.8676521,27.0682305,0.003))",
+      "ofmt": "csv",
+      "async": "False"
+    }
+  },
+  "sha256": "913b6e1776ab86ec6a66362e56d097034cbac867f2f62d57fc2b22723c997e3b",
+  "utc": "2026-12-18T04:09:25.012262+00:00"
+}

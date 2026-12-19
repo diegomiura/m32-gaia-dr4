@@ -1,0 +1,15 @@
+{
+  "request": {
+    "url": "https://ps1images.stsci.edu/cgi-bin/fitscut.cgi",
+    "params": {
+      "ra": 197.848188,
+      "dec": 34.42536539,
+      "format": "fits",
+      "size": 1600,
+      "red": "/rings.v3.skycell/2051/067/rings.v3.skycell.2051.067.stk.g.unconv.fits"
+    },
+    "post": false
+  },
+  "utc": "2026-12-18T17:03:38.360781+00:00",
+  "sha256": "41fd3312491b2040ddb53d9292b7755813c1849068c204faebf5854defa37e66"
+}

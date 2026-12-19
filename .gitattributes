@@ -1,0 +1,11 @@
+# Survey responses and historical protocol hashes depend on exact bytes.
+* text=auto eol=lf
+data/** -text
+reference/** -text
+pipeline/** -text
+*.pdf binary
+*.fits binary
+*.jpg binary
+*.png binary
+data/** linguist-vendored
+reference/** linguist-vendored

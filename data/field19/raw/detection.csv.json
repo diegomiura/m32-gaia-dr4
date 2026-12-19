@@ -1,0 +1,11 @@
+{
+  "request": {
+    "url": "https://catalogs.mast.stsci.edu/api/v0.1/panstarrs/dr2/detection.csv",
+    "params": {
+      "objID": "149311978482031065"
+    },
+    "post": false
+  },
+  "utc": "2026-12-18T17:02:49.769739+00:00",
+  "sha256": "fec7e3e678c0db59a7c866ec6a469540e524afd009e15aa28ca0a01fd6b4b0d1"
+}
